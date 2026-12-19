@@ -2,6 +2,8 @@
 
 # Loveri 恋予
 
+**官网 / Official site：[loveri.app](https://loveri.app)**
+
 > **代码还没放出来。** 开源版会和 Loveri App 上架同步公开，就放在这个仓库里。想第一时间知道：点右上角 Watch → Custom → 勾上 Releases，代码放出来那天会发一个 Release；或者先点个 Star。
 >
 > **The code is not here yet.** The open-source edition will be published in this repository when the Loveri app launches. To hear about it, click Watch → Custom → Releases (a release will be tagged that day), or star the repo.
